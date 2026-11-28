@@ -57,7 +57,7 @@ if st.checkbox("Criar gráfico de dispersão de preço e quilometragem"):
         opacity=0.35,
         hover_data=["model", "model_year", "condition"],
         labels={"odometer": "Quilometragem (milhas)", "price": "Preço (US$)"},
-        render_mode="webgl",
+        render_mode="svg",
     )
     st.plotly_chart(scatter, width="stretch")
 
