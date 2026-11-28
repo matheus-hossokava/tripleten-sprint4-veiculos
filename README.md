@@ -40,8 +40,9 @@ Crie um Web Service Python vinculado ao repositório, usando uma instância grat
 - Build Command `pip install -r requirements.txt`
 - Start Command `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`
 
-O link público deve ser adicionado aqui após a conclusão e verificação do deploy.
-Status atual da publicação: pendente de autenticação no Render.
+Aplicativo https://tripleten-sprint4-veiculos.onrender.com/
+
+O plano gratuito pode levar cerca de um minuto para iniciar após inatividade.
 
 ## Dados
 
